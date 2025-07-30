@@ -361,6 +361,7 @@ class Api:
             self.combined_asgi_app,
             host=self.config.host,
             port=self.config.port,
+            root_path=self.config.root_path,
             timeout_keep_alive=999999999,
         )
 

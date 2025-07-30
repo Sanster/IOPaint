@@ -134,3 +134,4 @@ RESTOREFORMER_HELP = "Enable RestoreFormer face restore. To also enhance backgro
 GIF_HELP = "Enable GIF plugin. Make GIF to compare original and cleaned image"
 
 INBROWSER_HELP = "Automatically launch IOPaint in a new tab on the default browser"
+ROOT_PATH_HELP = "Optional prefix that the app is hosted at, e.g. when behind a proxy like nginX"

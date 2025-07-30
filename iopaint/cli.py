@@ -99,6 +99,7 @@ def run(
 def start(
     host: str = Option("127.0.0.1"),
     port: int = Option(8080),
+    root_path: str = Option("", help=ROOT_PATH_HELP),
     inbrowser: bool = Option(False, help=INBROWSER_HELP),
     model: str = Option(
         DEFAULT_MODEL,
@@ -197,6 +198,7 @@ def start(
     api_config = ApiConfig(
         host=host,
         port=port,
+        root_path=root_path,
         inbrowser=inbrowser,
         model=model,
         no_half=no_half,
