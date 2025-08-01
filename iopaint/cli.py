@@ -193,7 +193,7 @@ def start(
             webbrowser.open(f"http://localhost:{port}", new=0, autoraise=True)
         yield
 
-    app = FastAPI(lifespan=lifespan)
+    app = FastAPI(lifespan=lifespan, root_path=root_path)
 
     api_config = ApiConfig(
         host=host,

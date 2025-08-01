@@ -356,12 +356,11 @@ class Api:
         return Response(content=numpy_to_bytes(mask, "png"), media_type="image/png")
 
     def launch(self):
-        self.app.include_router(self.router)
+        self.app.include_router(self.router, prefix=self.config.root_path)
         uvicorn.run(
             self.combined_asgi_app,
             host=self.config.host,
             port=self.config.port,
-            root_path=self.config.root_path,
             timeout_keep_alive=999999999,
         )
 
