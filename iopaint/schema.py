@@ -253,6 +253,7 @@ class PowerPaintTask(Choices):
 class ApiConfig(BaseModel):
     host: str
     port: int
+    root_path: str
     inbrowser: bool
     model: str
     no_half: bool
